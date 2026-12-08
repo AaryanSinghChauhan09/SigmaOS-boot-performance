@@ -156,8 +156,13 @@ pub fn parse_critical_chain(text: &str) -> Vec<ChainNode> {
         // Strip everything up to and including the marker (or leading ws).
         let s = match marker_col {
             Some(_) => {
-                let b = line.find(|c| c == '├' || c == '└').unwrap();
-                &line[b + '─'.len_utf8()..]
+                // Skip past '├'/'└' (3 bytes) and following '─' (3 bytes).
+                let b = line.find(['├', '└']).unwrap();
+                let after_marker = &line[b..];
+                let unit_start = after_marker
+                    .find(|c: char| c != '├' && c != '└' && c != '─')
+                    .unwrap_or(after_marker.len());
+                &line[b + unit_start..]
             }
             None => line.trim_start(),
         };
@@ -256,7 +261,7 @@ mod tests {
 
     #[test]
     fn parse_chain_tree() {
-        let text = "graphical.target @12.921s\n└─multi-user.target @12.921s\n  └─getty.target @12.921s\n    └─getty@tty1.service @12.921s+1.407s\n";
+        let text = "graphical.target @12.921s\n└─multi-user.target @12.921s\n  └─getty.target @12.921s\n    └─getty@tty1.service @12.921s +1.407s\n";
         let c = parse_critical_chain(text);
         assert_eq!(c.len(), 4);
         assert_eq!(c[0].unit, "graphical.target");
