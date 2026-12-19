@@ -1,6 +1,6 @@
 ---
 name: sigmaos-boot-performance-maintenance
-description: Maintain SigmaOS-boot-performance (system): boot performance component
+description: "Maintain SigmaOS-boot-performance (system): boot performance component"
 ---
 
 # SigmaOS-boot-performance Maintenance & Parity Skill
