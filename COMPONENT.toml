@@ -7,7 +7,7 @@ description = "boot timing analysis"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-boot-performance"]
 depends_on = []
 
 [maturity]
