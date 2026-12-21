@@ -3,7 +3,7 @@ name = "SigmaOS-boot-performance"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "boot performance component"
+description = "boot timing analysis"
 upstream = []
 
 [contract]
