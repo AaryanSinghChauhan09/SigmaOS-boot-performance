@@ -3,7 +3,7 @@ name = "SigmaOS-boot-performance"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS boot-performance component - boot"
+description = "boot timing analysis"
 
 [lib]
 name = "boot_performance"
