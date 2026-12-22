@@ -1,6 +1,6 @@
 # SigmaOS-boot-performance
 
-- **Description:** boot performance component
+- **Description:** boot timing analysis
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~358 non-empty LOC
 - **Tests:** `tests/` present
