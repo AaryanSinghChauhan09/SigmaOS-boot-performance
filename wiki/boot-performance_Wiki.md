@@ -4,7 +4,7 @@ boot performance component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-boot-performance`
 - **Maturity:** Implemented
 - **Language:** rust
 
