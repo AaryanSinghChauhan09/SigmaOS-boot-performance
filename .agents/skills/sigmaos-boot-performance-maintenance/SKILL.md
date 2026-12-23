@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-boot-performance` code, tests, manife
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-boot-performance" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
